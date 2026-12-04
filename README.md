@@ -195,7 +195,7 @@ No license file is currently included in this project. Add an appropriate licens
 
 ## 👨‍💻 Developer
 
-**Yash Tech Solutions**
+**Yasiru Gomida**
 
 **Project:** BuyGo – Gift Selling Android Application
 
